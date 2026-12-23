@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build & packaging artifacts
+build/
+dist/
+*.spec
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime configs, secrets, logs & local data
+app_settings.json
+app_settings.json.lock
+config.json
+config.json.lock
+.env
+*.log
+*.txt
+!requirements.txt

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="img">
+    <file>../resources/images/客服.png</file>
+    <file>../resources/images/user.png</file>
+  </qresource>
+</RCC>
